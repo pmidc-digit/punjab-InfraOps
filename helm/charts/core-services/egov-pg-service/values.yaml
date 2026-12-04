@@ -39,9 +39,19 @@ ccavanue-url-cancel: ""
 heap: "-Xmx768m -Xms768m"
 java-args: "-Dspring.profiles.active=monitoring"
 java-debug: "true"
+failed-tansactions-pickup-hours: ""
+failed-transactions-reconcile-job-cron: ""
 
 # Additional Container Envs
 env: |
+  {{- if index .Values "failed-tansactions-pickup-hours" }}
+  - name: FAILED_TANSACTIONS_PICKUP_HOURS
+    value: {{ index .Values "failed-tansactions-pickup-hours" | quote }}
+  {{- end }}
+  {{- if index .Values "failed-transactions-reconcile-job-cron" }}
+  - name: FAILED_TRANSACTIONS_RECONCILE_JOB_CRON
+    value: {{ index .Values "failed-transactions-reconcile-job-cron" | quote }}
+  {{- end }}
   - name: EGOV_PG_RECONCILIATION_SYSTEM_USER_UUID
     value: f831b87d-5334-4406-9ee9-8f35138e5922
   - name: SPRING_KAFKA_CONSUMER_GROUP_ID
