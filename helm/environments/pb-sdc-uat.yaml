@@ -476,7 +476,7 @@ covid-chatbot:
   cova-auth-token: "f77762bfd1a69c37227d9206c3c40c50c686f485"
 
 xstate-chatbot:
-  whatsapp-provider: "ValueFirst"
+  whatsapp-provider: "Karix"
   contact-card-whatsapp-number: "+918448098734"
   contact-card-whatsapp-name: "mSeva Punjab"
   valuefirst-whatsapp-number: "918448098734"
