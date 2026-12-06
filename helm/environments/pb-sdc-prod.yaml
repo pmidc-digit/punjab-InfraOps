@@ -534,8 +534,8 @@ egov-pg-service:
   payu-url: "secure.payu.in"
   payu-url-status: "info.payu.in"
   ccavanue-url-status: "https://api.ccavenue.com/apis/servlet/DoWebTrans"
-  failed-tansactions-pickup-hours: "168"
-  failed-transactions-reconcile-job-cron: "0 0 17 * * ?"
+  failed-tansactions-pickup-hours: "24"
+  failed-transactions-reconcile-job-cron: "0 0 2 * * ?"
 
 egov-url-shortening:
   replicas: 2
