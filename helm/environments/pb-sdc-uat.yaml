@@ -622,7 +622,7 @@ egov-pg-service:
   payu-url: "test.payu.in"
   payu-url-status: "test.payu.in"
   failed-tansactions-pickup-hours: "24"
-  failed-transactions-reconcile-job-cron: "0 0 13 * * ?"
+  failed-transactions-reconcile-job-cron: "0 0 2 * * ?"
   heap: "-Xmx192m -Xms192m -XX:TieredStopAtLevel=1"
   java-args: "-Dspring.profiles.active=production"
 
