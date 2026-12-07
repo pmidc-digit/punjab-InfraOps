@@ -482,7 +482,7 @@ egov-indexer-v2:
 
 
 egov-workflow-v2:
-  replicas: 1
+  replicas: 5
   memory_limits: 1400Mi
   heap: "-Xmx1200m -Xms1200m -Xmn900m -XX:TieredStopAtLevel=1 -server -XX:+UseG1GC"
   java-args: "-Dspring.profiles.active=production"
