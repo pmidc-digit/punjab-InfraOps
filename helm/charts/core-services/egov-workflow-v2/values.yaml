@@ -30,9 +30,36 @@ tracing-enabled: true
 heap: "-Xmx64m -Xms64m"
 java-args: "-Dspring.profiles.active=monitoring"
 workflow-statelevel: "true"
+notification-sms-enabled: "false"
+notification-email-enabled: "false"
+notification-assignment-sms-enabled: "false"
+notification-assignment-email-enabled: "false"
+egov-wf-reminder-enabled: "false"
+egov-wf-reminder-sms-enabled: "false"
+egov-wf-reminder-email-enabled: "false"
+egov-wf-reminder-per-business-service: "false"
+egov-wf-reminder-digest-enabled: "false"
 
 # Additional Container Envs
 env: |
+  - name: NOTIFICATION_SMS_ENABLED
+    value: {{ index .Values "notification-sms-enabled" | default "false" | quote }}
+  - name: NOTIFICATION_EMAIL_ENABLED
+    value: {{ index .Values "notification-email-enabled" | default "false" | quote }}
+  - name: NOTIFICATION_ASSIGNMENT_SMS_ENABLED
+    value: {{ index .Values "notification-assignment-sms-enabled" | default "false" | quote }}
+  - name: NOTIFICATION_ASSIGNMENT_EMAIL_ENABLED
+    value: {{ index .Values "notification-assignment-email-enabled" | default "false" | quote }}
+  - name: EGOV_WF_REMINDER_ENABLED
+    value: {{ index .Values "egov-wf-reminder-enabled" | default "false" | quote }}
+  - name: EGOV_WF_REMINDER_SMS_ENABLED
+    value: {{ index .Values "egov-wf-reminder-sms-enabled" | default "false" | quote }}
+  - name: EGOV_WF_REMINDER_EMAIL_ENABLED
+    value: {{ index .Values "egov-wf-reminder-email-enabled" | default "false" | quote }}
+  - name: EGOV_WF_REMINDER_PER_BUSINESS_SERVICE
+    value: {{ index .Values "egov-wf-reminder-per-business-service" | default "false" | quote }}
+  - name: EGOV_WF_REMINDER_DIGEST_ENABLED
+    value: {{ index .Values "egov-wf-reminder-digest-enabled" | default "false" | quote }}
   - name: SPRING_KAFKA_CONSUMER_GROUP_ID
     value: egov-tl-services
   - name: SPRING_KAFKA_PRODUCER_KEY_SERIALIZER
