@@ -17,6 +17,10 @@ heap: "-Xmx192m -Xms192m"
 
 # Additional Container Envs
 env: |
+  - name: MAIL_PROTOCOL
+    value: smtp
+  - name: MAIL_SMTPS_SSL_PROTOCOLS
+    value: TLSv1.2
   - name: NIC_MAIL_ENABLED
     value: "true"
   - name: MAIL_NIC_HOST_OTP
