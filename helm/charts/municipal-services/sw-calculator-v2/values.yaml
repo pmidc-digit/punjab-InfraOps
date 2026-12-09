@@ -32,6 +32,8 @@ java-args: "-Dspring.profiles.active=monitoring"
 
 # Additional Container Envs
 env: |
+  - name: NOTIFICATION_MAIL_CC_RECIPIENTS
+    value: msevasupport@gmail.com
   - name: KAFKA_LISTENER_CONCURRENCY
     value: "1"
   - name: SW_TENANT_THREAD_POOL_SIZE
