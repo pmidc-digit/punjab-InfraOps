@@ -491,15 +491,15 @@ egov-workflow-v2:
   spring-datasource-tomcat-max-active: "25"  
   wf-max-limit: "10000"
   workflow-statelevel: "true"
-  notification-sms-enabled: "false"
-  notification-email-enabled: "false"
+  notification-sms-enabled: "true"
+  notification-email-enabled: "true"
   notification-assignment-sms-enabled: "false"
-  notification-assignment-email-enabled: "false"
-  egov-wf-reminder-enabled: "false"
-  egov-wf-reminder-sms-enabled: "false"
-  egov-wf-reminder-email-enabled: "false"
+  notification-assignment-email-enabled: "true"
+  egov-wf-reminder-enabled: "true"
+  egov-wf-reminder-sms-enabled: "true"
+  egov-wf-reminder-email-enabled: "true"
   egov-wf-reminder-per-business-service: "false"
-  egov-wf-reminder-digest-enabled: "false"
+  egov-wf-reminder-digest-enabled: "true"
 
 egov-persister:
   memory_limits: 2200Mi
