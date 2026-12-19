@@ -135,3 +135,5 @@ env: |
   - name: TRACER_OPENTRACING_ENABLED
     value: "true" 
   {{- end }}
+  - name: SCHEDULER_BPA_AUTO_ESCALATION_CRON
+    value: {{ index .Values "scheduler-bpa-auto-escalation-cron" | quote }}
