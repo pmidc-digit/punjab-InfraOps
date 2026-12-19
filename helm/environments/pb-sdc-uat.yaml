@@ -1607,7 +1607,7 @@ bpa-services:
   java-debug: true
   tracing-enabled: "true"
   egov.idgen.bpa.applicationNum.format: PB-BP-[cy:yyyy-MM-dd]-[SEQ_EG_BP_APN]
-  scheduler-bpa-auto-escalation-cron: 0 15 17 ? * MON-SAT
+  scheduler-bpa-auto-escalation-cron: 0 45 18 ? * MON-SAT
 
 bpa-calculator:
   memory_limits: 384Mi
